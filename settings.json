@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "ideacraft.mcsh.gg",
-    "port": 25565,
+    "ip": "148.113.0.7",
+    "port": 11650,
     "version": "1.21.11",
     "try-creative": false
   },
